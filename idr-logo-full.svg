@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 80" width="320" height="80">
+  <defs>
+    <linearGradient id="cubeTop2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B2B;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#E85A1A;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cubeLeft2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1A1A1A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2D2D2D;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="cubeRight2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3A3A3A;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#555555;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Icon group, scaled to 80x80 canvas offset -->
+  <!-- Cube top face -->
+  <polygon points="40,8 64,21 40,34 16,21" fill="url(#cubeTop2)"/>
+  <!-- Cube left face -->
+  <polygon points="16,21 40,34 40,62 16,49" fill="url(#cubeLeft2)"/>
+  <!-- Cube right face -->
+  <polygon points="64,21 40,34 40,62 64,49" fill="url(#cubeRight2)"/>
+  <!-- Fracture -->
+  <polyline points="40,8 46,24 40,34" fill="none" stroke="#FF9A6C" stroke-width="1" stroke-opacity="0.6"/>
+  <!-- Center dot -->
+  <circle cx="40" cy="34" r="2" fill="#FF6B2B" opacity="0.9"/>
+
+  <!-- Divider line -->
+  <line x1="82" y1="18" x2="82" y2="62" stroke="#E0E0E0" stroke-width="1"/>
+
+  <!-- IDR acronym bold -->
+  <text x="96" y="38" font-family="'Georgia', 'Times New Roman', serif" font-size="26" font-weight="700" fill="#1A1A1A" letter-spacing="4">IDR</text>
+
+  <!-- Full name below -->
+  <text x="97" y="54" font-family="'Georgia', 'Times New Roman', serif" font-size="9" fill="#555555" letter-spacing="2.5">INSTITUTE OF DIGITAL RISK</text>
+</svg>
